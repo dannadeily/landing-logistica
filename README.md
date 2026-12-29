@@ -1,6 +1,8 @@
 # Landing Logística
 
-Landing page responsive de logística y envíos seguros, hecha con PHP, Tailwind CSS y JavaScript.
+Landing page responsive de logística y envíos seguros, hecha con HTML, Tailwind CSS y JavaScript.
+
+**Ver en línea:** https://dannadeily.github.io/landing-logistica/
 
 > **Proyecto de maqueta.** La marca, los clientes, las cifras y los datos de contacto son de ejemplo. El formulario no envía información a ningún servidor.
 
@@ -17,7 +19,7 @@ Landing page responsive de logística y envíos seguros, hecha con PHP, Tailwind
 
 | Herramienta | Uso |
 | --- | --- |
-| PHP | Divide la página en encabezado, contenido y pie |
+| HTML | Estructura de la página |
 | Tailwind CSS 3.4 | Estilos |
 | JavaScript | Validación y envío simulado del formulario |
 | Swiper 11 (CDN) | Carrusel de clientes |
@@ -25,15 +27,13 @@ Landing page responsive de logística y envíos seguros, hecha con PHP, Tailwind
 
 ## Cómo ejecutarlo
 
-Necesitas PHP. Node.js solo hace falta si vas a modificar los estilos.
+No necesita servidor ni instalación. Node.js solo hace falta si vas a modificar los estilos.
 
 ```bash
 git clone https://github.com/dannadeily/landing-logistica.git
-cd landing-logistica
-php -S localhost:8000
 ```
 
-Abre `http://localhost:8000` en el navegador. También puedes copiar la carpeta dentro de `htdocs` si usas XAMPP.
+Abre el archivo `index.html` en el navegador.
 
 ## Modificar los estilos
 
@@ -48,9 +48,7 @@ Los estilos se editan en `assets/css/input.css` y `tailwind.config.js`. El archi
 ## Estructura
 
 ```
-├── index.php             Contenido principal
-├── header.php            Encabezado
-├── footer.php            Pie de página y botón de WhatsApp
+├── index.html            Página completa
 ├── tailwind.config.js    Colores, sombras y tamaños
 └── assets/
     ├── css/              Estilos
