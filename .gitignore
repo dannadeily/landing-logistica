@@ -1,0 +1,27 @@
+# Dependencias (se instalan con npm install)
+node_modules/
+
+# Claves y configuración privada
+.env
+.env.*
+!.env.example
+
+# Registros y temporales
+*.log
+*.tmp
+*.bak
+
+# Copias de seguridad y comprimidos
+*-backup*/
+*.zip
+*.rar
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores y herramientas locales
+.vscode/
+.idea/
+.claude/settings.local.json

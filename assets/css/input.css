@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========= FUENTES ========= */
+@font-face {
+    font-family: "helvetica";
+    src: url("../../assets/font/Helvetica.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "lituora";
+    src: url("../../assets/font/Lituora.woff2") format("woff2");
+    font-display: swap;
+}
+
+@layer base {
+    body {
+        font-family: "helvetica", sans-serif;
+    }
+
+    /* Tamaños por defecto (escritorio) */
+    h1 {
+        font-family: "lituora", sans-serif;
+        font-size: 50px;
+
+
+    }
+
+    h2 {
+        font-family: "lituora", sans-serif;
+        font-size: 45px;
+
+    }
+
+    h3 {
+        font-family: "lituora", sans-serif;
+        font-size: 22px;
+
+
+    }
+
+    .body-number {
+        font-family: 'helvetica', sans-serif;
+        font-size: 28px;
+        font-weight: 400;
+    }
+
+    .body-30 {
+        font-family: 'helvetica', sans-serif;
+        font-size: 30px;
+        font-weight: 800;
+    }
+
+    .body {
+        font-family: 'helvetica', sans-serif;
+        font-size: 22px;
+        font-weight: 400;
+    }
+
+    .body1 {
+        font-family: 'helvetica', sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+    }
+
+    .body2 {
+        font-family: 'helvetica', sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+
+    .body3 {
+        font-family: 'helvetica', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .body4 {
+        font-family: 'helvetica', sans-serif;
+        font-size: 14px;
+        font-weight: 100;
+    }
+
+    .btn-text {
+        font-family: 'lituora', sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+    }
+
+    input {
+        font-family: 'helvetica', sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+    }
+    
+
+    label {
+        font-family: 'lituora', sans-serif;
+        font-size: 12px;
+        font-weight: 800;
+    }
+
+    @media (max-width: 767px) {
+        h1 {
+            font-size: 40px;
+
+        }
+
+        h2 {
+            font-size: 35px;
+
+        }
+
+        h3 {
+            font-size: 18px;
+
+        }
+
+        .btn-text {
+            font-size: 18px;
+        }
+
+        .body {
+
+            font-size: 18px;
+
+        }
+    }
+}
+
+@layer components {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Campo con error en el formulario */
+    #contactForm [aria-invalid="true"] {
+        border-color: #dc2626;
+        background-color: #fef2f2;
+        outline: 1px solid #dc2626;
+        outline-offset: 0;
+    }
+
+    .card-glass {
+        position: relative;
+        overflow: hidden;
+        background: rgba(11, 31, 58, 0.78);
+        border-radius: 10px;
+    }
+
+    .card-glass::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+
+        background:
+            /* Arriba */
+            linear-gradient(to bottom,
+                rgba(255, 255, 255, .12),
+                rgba(255, 255, 255, 0)) top/100% 2px no-repeat,
+
+            /* Abajo */
+            linear-gradient(to top,
+                rgba(255, 255, 255, .06),
+                rgba(255, 255, 255, 0)) bottom/100% 2px no-repeat,
+
+            /* Izquierda */
+            linear-gradient(to right,
+                rgba(255, 255, 255, .10),
+                rgba(255, 255, 255, 0)) left/2px 100% no-repeat,
+
+            /* Derecha */
+            linear-gradient(to left,
+                rgba(255, 255, 255, .10),
+                rgba(255, 255, 255, 0)) right/2px 100% no-repeat;
+    }
+}
